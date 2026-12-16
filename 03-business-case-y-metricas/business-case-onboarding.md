@@ -1,6 +1,6 @@
 # Business Case & Value Delivery: Automatización del Onboarding B2B
 
-**Iniciativa:** Fast-Track Onboarding & Validación KYC Progresiva  
+**Iniciativa:** Fast-Track Onboarding & Validación KYC (Know Your Customer) Progresiva  
 **Squad:** Onboarding & Activación  
 **Sponsor / PM:** Product Manager del Squad (Co-diseñado con facilitación de Product Coach)  
 **Horizonte:** Q1 2027  
